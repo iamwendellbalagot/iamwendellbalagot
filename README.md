@@ -6,7 +6,7 @@
 
 I’m a senior software engineer with a background in electronics engineering. I enjoy building software, understanding how systems work, and occasionally taking them apart to see if they could work better.
 
-I was one of the early engineers behind [GoGo Xpress](https://www.gogoxpress.com/) at QuadX, then worked on distributed systems and AI prototypes with the Server Solutions Group at Samsung Research. These days, my professional work revolves around cybersecurity, cloud infrastructure, and software engineering.
+I was one of the early engineers behind [GoGo Xpress](https://www.gogoxpress.com/) at QuadX, then worked on distributed systems and AI prototypes with the Server Solutions Lab at Samsung Research. These days, my professional work revolves around cybersecurity, cloud infrastructure, and software engineering.
 
 ### On my workbench
 
