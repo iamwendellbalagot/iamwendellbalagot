@@ -6,7 +6,7 @@ Outside of work, I build developer tools and explore mathematics, computational 
 
 ### Elsewhere
 
-I also publish experiments in computer vision, machine learning, and signal processing on [Kaggle](https://www.kaggle.com/delllectron). Three of my notebooks have collectively received over 40,000 views.
+I also publish experiments in computer vision, machine learning, and signal processing on [Kaggle](https://www.kaggle.com/delllectron).
 
 ---
 
